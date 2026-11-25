@@ -1,0 +1,61 @@
+/* Contenedor principal de la tarjeta de pago */
+.panel-card-payment {
+  margin-top: var(--spacing-lg, 1rem);
+  padding: var(--spacing-md, 1rem) var(--spacing-lg, 1.25rem);
+  border: 1px solid var(--color-soft-purple, #e2d9f3);
+  border-radius: var(--radius-md, 10px);
+  background: var(--color-bg-light, #f8f6fc);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+/* Título */
+.panel-card-payment h4 {
+  margin: 0 0 var(--spacing-sm, 0.75rem) 0;
+  color: var(--color-dark, #2b2140);
+  font-size: var(--font-size-sm, 0.9rem);
+  font-weight: 700;
+}
+
+/* Filas de información (Fecha y Estado) */
+.panel-card-payment .payment-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.panel-card-payment .payment-row:last-child {
+  margin-bottom: 0;
+}
+
+.panel-card-payment .payment-row strong {
+  color: var(--color-dark, #2b2140);
+  font-weight: 600;
+}
+
+/* Badge de Estado */
+.panel-card-payment .badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+/* Estado Aprobado / Pagado */
+.panel-card-payment .badge-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+/* Estado Pendiente / Advertencia */
+.panel-card-payment .badge-warning {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+}

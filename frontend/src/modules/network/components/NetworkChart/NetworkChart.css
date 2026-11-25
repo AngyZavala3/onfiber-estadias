@@ -1,0 +1,53 @@
+/* Panel y Estructura */
+.panel-grafica {
+  flex: 1.6;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.grafica-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.grafica-header h4 {
+  margin: 0;
+  color: #6b7280;
+}
+
+.live-tag { color: #10b981; }
+.off-tag  { color: #9ca3af; }
+
+/* Contenedor SVG */
+.svg-container {
+  width: 100%;
+  height: 140px;
+}
+
+.svg-chart {
+  width: 100%;
+  height: 100%;
+}
+
+/* Elementos del SVG */
+.linea-punteada { stroke: #f3f4f6; stroke-dasharray: 3; }
+.linea-eje      { stroke: #e5e7eb; }
+
+.eje-texto {
+  font-size: 9px;
+  fill: #9ca3af;
+}
+
+.texto-derecha   { text-anchor: end; }
+.texto-izquierda { text-anchor: start; }
+.texto-centro    { text-anchor: middle; }
+
+/* Trazo y Puntos */
+.area-sombra    { fill: url(#colorGradient); }
+.linea-grafica  { fill: none; stroke: #c084fc; stroke-width: 2.5; }
+.punto-grafica  { fill: #ffffff; stroke: #a855f7; stroke-width: 2; }

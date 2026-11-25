@@ -1,0 +1,110 @@
+/* ==========================================
+   Barra de Navegación (Línea Fina Blanca)
+   ========================================== */
+.navbar {
+  background-color: var(--color-primary, #3d1365);
+  padding: 0 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  height: 64px;
+}
+
+.brand {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  height: 100%;
+}
+
+/* Enlaces Base (100% Transparentes y Texto Blanco) */
+.nav-btn {
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.7) !important; /* Blanco suave para los inactivos */
+  border: none !important;
+  outline: none;
+  padding: 0 16px;
+  height: 100%;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover en Enlaces */
+.nav-btn:hover {
+  color: #ffffff !important; /* Blanco puro al pasar el cursor */
+}
+
+/* Módulo Activo: Texto Blanco Brillante Sin Caja */
+.nav-btn.active {
+  color: #ffffff !important;
+  font-weight: 600;
+  background: transparent !important;
+}
+
+/* Línea Fina Blanca Inferior */
+.nav-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: 12px; /* Altura ajustada justo debajo del texto */
+  left: 16px;
+  right: 16px;
+  height: 2px; /* Línea fina */
+  background-color: #ffffff; /* Color Blanco puro */
+  border-radius: 1px;
+}
+
+/* Botón Cerrar Sesión */
+.logout-btn {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-left: 12px;
+  transition: all 0.2s ease-in-out;
+}
+
+.logout-btn:hover {
+  background-color: rgba(239, 68, 68, 0.8);
+  border-color: rgba(239, 68, 68, 0.8);
+}
+
+/* Adaptación Móvil */
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    padding: 16px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-btn {
+    height: 40px;
+  }
+
+  .nav-btn.active::after {
+    bottom: 4px;
+  }
+}

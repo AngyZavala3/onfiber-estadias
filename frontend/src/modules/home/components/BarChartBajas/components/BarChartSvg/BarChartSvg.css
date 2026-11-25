@@ -1,0 +1,113 @@
+
+.barchart-bajas-body-container {
+  padding: 18px 16px 12px 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.barchart-bajas-body {
+  display: flex;
+  height: 180px;
+  position: relative;
+}
+
+.barchart-bajas-y-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-right: 10px;
+  font-size: 0.75rem;
+  color: #888;
+  font-weight: 500;
+}
+
+.barchart-bajas-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.barchart-bajas-bars-container {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  position: relative;
+  border-left: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0 4px;
+}
+
+.barchart-bajas-average-line {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.barchart-bajas-average-line svg {
+  width: 100%;
+  height: 100%;
+}
+
+.barchart-bajas-average-line line {
+  stroke: #9333ea;
+  stroke-dasharray: 4 3;
+  stroke-width: 1.5;
+}
+
+.barchart-bajas-col {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  margin: 0 2px;
+}
+
+.barchart-bajas-bar-fill {
+  width: 100%;
+  max-width: 14px;
+  height: 100%;
+  cursor: pointer;
+}
+
+.barchart-bajas-bar-rect {
+  fill: #7e22ce;
+  rx: 4px;
+  transition: y 0.3s cubic-bezier(0.4, 0, 0.2, 1), height 0.3s cubic-bezier(0.4, 0, 0.2, 1), fill 0.2s ease;
+}
+
+.barchart-bajas-bar-fill:hover .barchart-bajas-bar-rect {
+  fill: #9333ea;
+}
+
+.barchart-bajas-tooltip {
+  position: absolute;
+  top: -28px;
+  background-color: #17072b;
+  color: #ffffff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  white-space: nowrap;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.barchart-bajas-x-axis {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8px;
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.barchart-bajas-month-text {
+  flex: 1;
+  text-align: center;
+}

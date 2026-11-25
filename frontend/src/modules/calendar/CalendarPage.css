@@ -1,0 +1,66 @@
+/* src/modules/calendar/CalendarPage.css */
+.checkfy-calendar-wrapper {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  height: auto;
+}
+
+.calendar-main-layout {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-height: auto; 
+  height: auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.calendar-grid-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 20px;
+  width: 100%;
+  height: auto;
+}
+
+.calendar-status {
+  padding: 20px;
+  font-weight: 600;
+}
+
+.calendar-status.error {
+  color: var(--color-danger, #d32f2f);
+}
+
+/* --- Media Queries Responsivas --- */
+
+/* Laptops pequeñas y Tablets (Vertical) */
+@media screen and (max-width: 1024px) {
+  .calendar-grid-layout {
+    grid-template-columns: 1fr; /* Coloca el Sidebar arriba y la Agenda abajo */
+    gap: 24px;
+  }
+
+  .calendar-main-layout {
+    min-height: auto;
+  }
+}
+
+/* Teléfonos Móviles */
+@media screen and (max-width: 600px) {
+  .checkfy-calendar-wrapper {
+    padding: 10px;
+    gap: 12px;
+  }
+
+  .calendar-main-layout {
+    padding: 10px;
+  }
+}

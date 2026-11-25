@@ -1,0 +1,47 @@
+/*Contenedor Principal de la Vista de Pagos*/
+.payment-history-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+/* Barra de Filtros Superior*/
+.payment-filters-bar {
+  margin-bottom: 12px;
+  gap: 16px;
+}
+/* Contenedor y Envoltorio de la Tabla*/
+.payment-table-wrapper {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+}
+/*Estilos Base de la Tabla*/
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+  min-width: 700px; 
+}
+/* Celdas de Encabezado y Datos */
+.payment-table th,
+.payment-table td {
+  padding: 16px;
+  border-bottom: 1px solid #f0ecf7;
+}
+/* Encabezados de Columna */
+.payment-table th {
+  background-color: #f8f5fc;
+  color: #3d1365;
+  font-weight: 700;
+  font-size: 14px;
+}
+/* Mensaje mostrado cuando la búsqueda o filtro no arroja resultados */
+.payment-table-empty {
+  text-align: center;
+  padding: 24px 16px;
+  color: #888888;
+  font-size: 0.9rem;
+}

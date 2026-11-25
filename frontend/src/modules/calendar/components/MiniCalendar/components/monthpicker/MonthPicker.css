@@ -1,0 +1,4 @@
+/* Layout en 3 columnas para el selector de los 12 meses */
+.mini-calendar-month-picker {
+  grid-template-columns: repeat(3, 1fr);
+}

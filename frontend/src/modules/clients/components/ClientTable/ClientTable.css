@@ -1,0 +1,114 @@
+/*Contenedor Principal y Scroll Horizontal*/
+.client-table-wrapper {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+}
+
+/*Estructura Base de la Tabla*/
+.client-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+  min-width: 700px;
+}
+
+.client-table th,
+.client-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0ecf7;
+}
+
+.client-table th {
+  background-color: #f8f5fc;
+  color: #3d1365;
+  font-weight: 700;
+}
+
+/*Estilos de Contenido y Badges*/
+.client-table-name {
+  font-weight: 600;
+}
+
+.client-table-doc {
+  color: #888;
+}
+
+/* Formato visual para direcciones IP */
+.client-table code {
+  background-color: #f0ecf7;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #5b2e8a;
+  font-family: monospace;
+}
+
+/*Badges de Estado del Servicio*/
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-active { background-color: #e8f5e9; color: #2e7d32; }
+.status-suspended { background-color: #ffebee; color: #c62828; }
+.status-pending_installation { background-color: #e3f2fd; color: #1565c0; }
+.status-cancelled { background-color: #eee; color: #616161; }
+
+/* Botón Ver Expediente */
+.btn-view-client {
+  background: transparent;
+  border: 1px solid #5b2e8a;
+  color: #5b2e8a;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-view-client:hover {
+  background: #5b2e8a;
+  color: #ffffff;
+}
+
+/* Contenedor de Acciones */
+.acciones-contenedor {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Botón Editar Mejorado */
+.btn-edit-client {
+  background-color: #f3eef8;
+  border: 1.5px solid #dcd0e8;
+  color: #5b2e8a;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-edit-client:hover {
+  background-color: #5b2e8a;
+  color: #ffffff;
+  border-color: #5b2e8a;
+  box-shadow: 0 2px 6px rgba(91, 46, 138, 0.25);
+  transform: translateY(-1px);
+}
+
+.btn-edit-client:active {
+  transform: translateY(0);
+  box-shadow: none;
+}

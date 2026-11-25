@@ -1,0 +1,26 @@
+/* src/modules/clients/components/EditClientModal/components/EditClientFormPlan.css */
+
+.grupo-input select {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  background-color: white;
+}
+
+.grupo-input input[type='number'] {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+}
+
+.grupo-input select:focus {
+  border-color: #6b21a8;
+}
+
+.grupo-input input[type='number']:focus {
+  border-color: #6b21a8;
+}

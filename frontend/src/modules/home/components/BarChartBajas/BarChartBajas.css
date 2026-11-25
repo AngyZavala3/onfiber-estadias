@@ -1,0 +1,19 @@
+/* ==========================================
+   CONTENEDOR PRINCIPAL Y LOADING
+   ========================================== */
+.barchart-bajas-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+.barchart-bajas-loading {
+  padding: 40px;
+  text-align: center;
+  color: #666;
+}

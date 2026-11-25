@@ -1,0 +1,4 @@
+/* Layout en 2 columnas para el listado de años */
+.mini-calendar-year-picker {
+  grid-template-columns: repeat(2, 1fr);
+}

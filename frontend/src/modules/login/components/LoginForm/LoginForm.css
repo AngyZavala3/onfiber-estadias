@@ -1,0 +1,41 @@
+/* Estructura y Espaciado del Formulario*/
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/*Banner de Mensajes de Error / Alerta*/
+.error-banner {
+  background-color: #fde8e8;
+  color: #e53e3e;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/*Botón Principal de Envío*/
+.login-btn {
+  background-color: var(--color-primary, #3d1365);
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 8px;
+}
+
+/* Estado Hover: Oscurece el botón solo si está habilitado */
+.login-btn:hover:not(:disabled) {
+  background-color: var(--color-primary-dark, #2a0c47);
+}
+
+/* Estado Deshabilitado: Modifica la apariencia y el cursor si las validaciones no se cumplen */
+.login-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

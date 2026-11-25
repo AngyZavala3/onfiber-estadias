@@ -1,0 +1,66 @@
+/* Primera Columna (Referencia idéntica a Contrato) */
+.payment-reference-cell {
+  font-weight: 700;
+  color: #1a0a38;
+}
+/* Nombre de cliente e ID */
+.payment-customer-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+/* Nombre del cliente*/
+.payment-customer-cell .customer-name {
+  font-weight: 600;
+  color: #050505;
+  font-size: 14px;
+  line-height: 1.2;
+}
+/* Subtexto con el ID del cliente*/
+.payment-customer-cell .customer-id-sub {
+  color: #8c8c8c;
+  font-size: 12px;
+  font-weight: 400;
+  margin-top: 4px;
+}
+/* Monto */
+/* Celda de Monto resaltada */
+.payment-amount-cell {
+  font-weight: 700;
+  color: #1a0a38;
+  white-space: nowrap;
+}
+/* Celda de texto regular*/
+.payment-text-cell {
+  color: #0a0a0a;
+  font-size: 14px;
+}
+/* 3. Badges tipo Pill*/
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+/* Completado */
+.status-badge.badge-active {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+/* Pendiente */
+.status-badge.badge-pending {
+  background-color: #fff8e1;
+  color: #b78103;
+}
+/* Rechazado */
+.status-badge.badge-suspended {
+  background-color: #ffebee;
+  color: #c62828;
+}
+/* Por defecto */
+.status-badge.badge-neutral {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}

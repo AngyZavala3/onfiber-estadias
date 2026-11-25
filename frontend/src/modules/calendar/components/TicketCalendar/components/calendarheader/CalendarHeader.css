@@ -1,0 +1,73 @@
+
+/* Contenedor principal de la barra superior del calendario */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #e6e1ef;
+}
+
+.calendar-header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.calendar-header-title h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3d1365;
+  margin: 0;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+/* Botón de navegación individual */
+.nav-btn {
+  background: #f7f5fa;
+  border: 1px solid #c1bdda;
+  color: #3c1a7d;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-btn:hover {
+  background-color: #4a1776;
+  color: #ffffff;
+  border-color: #4a1776;
+}
+
+/* Contenedor tipo toggle para seleccionar el modo de vista*/
+.view-mode-selector {
+  display: flex;
+  background-color: #e6e1ef;
+  padding: 3px;
+  border-radius: 6px;
+  gap: 2px;
+}
+
+/* Botón dentro del selector de modos de vista */
+.view-btn {
+  border: none;
+  background: transparent;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #533d8b;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.view-btn.active {
+  background-color: #3d1365;
+  color: #ffffff;
+}

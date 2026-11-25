@@ -1,0 +1,79 @@
+/* src/modules/clients/components/ClientFile/components/ClientFileHistory.css */
+
+.history-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.printable-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.printable-table th {
+  color: #5b2e8a;
+  background: #f1f5f9;
+  font: bold 11px/1.2 sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 8px 10px;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.printable-table td {
+  padding: 8px 10px;
+  border-bottom: 1px dashed #e2e8f0;
+  color: #334155;
+}
+
+.printable-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Alineaciones y detalles de texto */
+.text-right { text-align: right; }
+.text-center { text-align: center; }
+
+.ref-badge {
+  background: #edf2f7;
+  color: #475569;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.amount-cell {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.amount-cell small {
+  font-weight: 400;
+  color: #64748b;
+  font-size: 10px;
+}
+
+/* Estado de los Pagos */
+.payment-tag {
+  font: bold 10px/1 sans-serif;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 10px;
+  display: inline-block;
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.payment-tag.completado, .payment-tag.pagado { background: #dcfce7; color: #15803d; }
+.payment-tag.pendiente { background: #fef3c7; color: #b45309; }
+.payment-tag.fallido, .payment-tag.rechazado { background: #fee2e2; color: #b91c1c; }
+
+.empty-history-cell {
+  text-align: center;
+  color: #94a3b8;
+  font-style: italic;
+  padding: 16px !important;
+}

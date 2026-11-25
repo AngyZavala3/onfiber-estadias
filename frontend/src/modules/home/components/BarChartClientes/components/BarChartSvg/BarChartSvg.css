@@ -1,0 +1,115 @@
+/* ÁREA INTERNA DEL GRÁFICO */
+.barchart-body-container {
+  padding: 20px;
+}
+
+.barchart-body {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  height: 200px;
+}
+
+/* EJE Y (VALORES) */
+.barchart-y-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 24px;
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.barchart-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* BARRAS Y LÍNEA DE PROMEDIO */
+.barchart-bars-container {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 2px;
+}
+
+.barchart-col {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+}
+
+.barchart-bar-fill {
+  width: 100%;
+  max-width: 24px;
+  height: 100%;
+  cursor: pointer;
+}
+
+.barchart-bar-rect {
+  fill: #6b21a8;
+  rx: 4px;
+  transition: y 0.3s ease, height 0.3s ease, fill 0.2s ease;
+}
+
+.barchart-bar-fill:hover .barchart-bar-rect {
+  fill: #7e22ce;
+}
+
+.barchart-x-axis {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8px;
+  gap: 8px;
+}
+
+.barchart-month-text {
+  flex: 1;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.barchart-tooltip {
+  position: absolute;
+  top: -30px;
+  background-color: #1f2937;
+  color: #ffffff;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  white-space: nowrap;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* LÍNEA HORIZONTAL DEL PROMEDIO */
+.barchart-average-line {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.barchart-average-line svg {
+  width: 100%;
+  height: 100%;
+}
+
+.barchart-average-line line {
+  stroke: #a855f7;
+  stroke-dasharray: 5 4;
+  stroke-width: 2;
+}

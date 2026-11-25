@@ -1,0 +1,43 @@
+
+.details-subrow td {
+  padding: 0 !important;
+  background-color: #faf5ff;
+}
+
+.details-container {
+  padding: 10px 16px 12px 32px;
+  border-bottom: 1px dashed #e9d5ff;
+}
+
+.cancellations-subtable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.cancellations-subtable th {
+  padding: 8px 10px;
+  border-bottom: 1px solid #cbd5e1;
+  background: #f3f4f6;
+  color: #475569;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.cancellations-subtable td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #f1f5f9;
+  background: #f8fafc;
+  color: #334155;
+}
+
+.cancellations-subtable th:last-child,
+.cancellations-subtable td:last-child {
+  text-align: right;
+}
+
+.details-empty {
+  font-size: 0.8rem;
+  color: #888888;
+  font-style: italic;
+}

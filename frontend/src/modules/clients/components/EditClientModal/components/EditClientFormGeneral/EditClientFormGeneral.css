@@ -1,0 +1,40 @@
+/* src/modules/clients/components/EditClientModal/components/EditClientFormGeneral.css */
+
+.bloque-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.grupo-input {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.grupo-input label {
+  font-size: 11px;
+  font-weight: bold;
+  color: #374151;
+}
+
+.grupo-input input {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+}
+
+.grupo-input input:focus {
+  border-color: #6b21a8;
+}
+
+.fila-doble {
+  display: flex;
+  gap: 12px;
+}
+
+.fila-doble .grupo-input {
+  flex: 1;
+}

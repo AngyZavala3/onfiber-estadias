@@ -1,0 +1,43 @@
+/* TicketCalendar.css */
+
+.ticket-calendar-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+/* Detalle de ticket seleccionado */
+.ticket-detail-card {
+  margin-top: 18px;
+  padding: 18px;
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #ece8f4;
+  box-shadow: 0 14px 30px rgba(79, 41, 134, 0.08);
+  box-sizing: border-box;
+}
+
+.ticket-detail-card h4 {
+  margin-bottom: 12px;
+  color: #3d1365;
+}
+
+.ticket-detail-card p {
+  margin: 8px 0;
+  color: #5b2e8a;
+  font-size: 14px;
+}
+
+.ticket-detail-empty {
+  color: #8174a7;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+@media (max-width: 480px) {
+  .ticket-detail-card {
+    padding: 12px;
+  }
+}

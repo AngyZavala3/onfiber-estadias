@@ -1,0 +1,36 @@
+/* Contenedor Principal de la Pantalla*/
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  background-color: #f4f5f7;
+  padding: 16px;
+}
+
+/* Tarjeta  (Card)*/
+.login-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08); 
+  width: 100%;
+  max-width: 400px; 
+}
+
+/* Tipografía y Textos del Encabezado*/
+.login-card h2 {
+  margin: 0 0 6px 0;
+  color: var(--color-primary, #3d1365);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Subtítulo con instrucciones breves */
+.login-subtitle {
+  margin: 0 0 24px 0;
+  color: #666;
+  font-size: 0.85rem;
+  text-align: center;
+}

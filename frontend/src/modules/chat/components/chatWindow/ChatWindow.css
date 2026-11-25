@@ -1,0 +1,21 @@
+/* Contenedor principal de la ventana de chat */
+.chat-window-container {
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+/* Área central desplazable que contiene la lista de mensajes */
+.chat-messages-area {
+  flex: 1;
+  min-height: 0;
+  padding: var(--spacing-md);
+  overflow-y: auto;
+  background-color: #fcfbfe;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}

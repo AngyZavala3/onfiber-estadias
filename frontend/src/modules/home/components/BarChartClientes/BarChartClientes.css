@@ -1,0 +1,15 @@
+/* CONTENEDOR PRINCIPAL DE LA TARJETA */
+.barchart-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 24px;
+}
+
+.barchart-loading {
+  padding: 40px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.9rem;
+}

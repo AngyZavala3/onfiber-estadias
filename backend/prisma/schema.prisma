@@ -1,0 +1,165 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id              Int          @id @default(autoincrement())
+  email           String       @unique
+  password        String
+  fullName        String
+  role            Role         @default(SUPPORT)
+  createdAt       DateTime     @default(now()) @map("created_at")
+  updatedAt       DateTime     @updatedAt @map("updated_at")
+  auditLogs       AuditLog[]
+  assignedTickets WorkTicket[] @relation("AssignedTechnician")
+  createdTickets  WorkTicket[] @relation("CreatedBySupport")
+  finishedTickets WorkTicket[] @relation("FinishedByTechnician")
+
+  @@map("users")
+}
+
+// Representa a cualquier persona que entabla contacto (Prospecto o Cliente)
+model Customer {
+  id             Int           @id @default(autoincrement())
+  fullName       String        @map("full_name")
+  phone          String        @unique
+  telegramChatId String?       @unique @map("telegram_chat_id")
+  createdAt      DateTime      @default(now()) @map("created_at")
+  updatedAt      DateTime      @updatedAt @map("updated_at")
+  
+  messages       ChatMessage[]
+  contract       Contract?     
+
+  @@index([phone])
+  @@index([telegramChatId])
+  @@map("customers")
+}
+
+// Exclusivo para Clientes Contratados (Módulo Clients)
+model Contract {
+  id             Int           @id @default(autoincrement())
+  contractNumber String        @unique @map("contract_number")
+  customerId     Int           @unique @map("customer_id")
+  address        String
+  internetPlan   String        @map("internet_plan")
+  ipAddress      String?       @map("ip_address")
+  routerMac      String?       @map("router_mac")
+  cutoffDay      Int           @default(5) @map("cutoff_day")
+  status         ClientStatus  @default(ACTIVE)
+  createdAt      DateTime      @default(now()) @map("created_at")
+  updatedAt      DateTime      @updatedAt @map("updated_at")
+
+  customer       Customer      @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  payments       Payment[]
+  workTickets    WorkTicket[]
+
+  @@index([customerId])
+  @@index([status])
+  @@map("contracts")
+}
+
+model ChatMessage {
+  id             Int      @id @default(autoincrement())
+  customerId     Int      @map("customer_id")
+  senderType     String   @map("sender_type")
+  textEncrypted  String   @map("text_encrypted")
+  isFromTelegram Boolean  @default(false) @map("is_from_telegram")
+  createdAt      DateTime @default(now()) @map("created_at")
+  customer       Customer @relation(fields: [customerId], references: [id], onDelete: Cascade)
+
+  @@index([customerId, createdAt])
+  @@map("chat_messages")
+}
+
+model WorkTicket {
+  id               Int          @id @default(autoincrement())
+  contractId       Int          @map("contract_id") 
+  assignedTechId   Int?         @map("assigned_tech_id")
+  createdSupportId Int          @map("created_support_id")
+  finishedTechId   Int?         @map("finished_tech_id")
+  title            String
+  description      String
+  closingReport    String?      @map("closing_report")
+  status           TicketStatus @default(PENDING)
+  scheduledDate    DateTime     @map("scheduled_date")
+  finishedAt       DateTime?    @map("finished_at")
+  createdAt        DateTime     @default(now()) @map("created_at")
+  updatedAt        DateTime     @updatedAt @map("updated_at")
+  
+  assignedTech     User?        @relation("AssignedTechnician", fields: [assignedTechId], references: [id])
+  createdBySupport User         @relation("CreatedBySupport", fields: [createdSupportId], references: [id])
+  contract         Contract     @relation(fields: [contractId], references: [id])
+  finishedByTech   User?        @relation("FinishedByTechnician", fields: [finishedTechId], references: [id])
+
+  @@index([assignedTechId, scheduledDate])
+  @@index([contractId])
+  @@index([status])
+  @@map("work_tickets")
+}
+
+model Payment {
+  id                   Int           @id @default(autoincrement())
+  referenceNumber      String        @unique @map("reference_number")
+  contractId           Int           @map("contract_id") 
+  amount               Float         @default(0)
+  currency             String        @default("MXN")
+  concept              String
+  status               PaymentStatus @default(PENDING)
+  paymentMethod        String        @map("payment_method")
+  cardDetailsEncrypted String?       @map("card_details_encrypted")
+  paidAt               DateTime      @map("paid_at")
+  createdAt            DateTime      @default(now()) @map("created_at")
+  
+  contract             Contract      @relation(fields: [contractId], references: [id])
+
+  @@index([contractId, paidAt])
+  @@index([status])
+  @@map("payments")
+}
+
+model AuditLog {
+  id          Int      @id @default(autoincrement())
+  userId      Int      @map("user_id")
+  action      String
+  targetTable String   @map("target_table")
+  targetId    Int      @map("target_id")
+  details     String
+  createdAt   DateTime @default(now()) @map("created_at")
+  user        User     @relation(fields: [userId], references: [id])
+
+  @@index([userId])
+  @@index([targetTable, targetId])
+  @@index([createdAt])
+  @@map("audit_logs")
+}
+
+enum Role {
+  SUPPORT
+  TECHNICIAN
+  ADMIN
+}
+
+enum PaymentStatus {
+  APPROVED
+  PENDING
+  REJECTED
+  REFUNDED
+}
+
+enum TicketStatus {
+  PENDING
+  IN_PROGRESS
+  DONE
+  CANCELLED
+}
+
+enum ClientStatus {
+  ACTIVE
+  SUSPENDED
+  CANCELLED
+  PENDING_INSTALLATION
+}

@@ -1,0 +1,54 @@
+/* Matriz principal de 7 columnas para los días de la semana */
+.mini-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+/* Dimensiones  base para encabezados y botones de días */
+.mini-calendar-weekday,
+.mini-calendar-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  font-size: 12px;
+  color: #6e5494;
+  border-radius: 10px;
+}
+
+/* Encabezados estáticos (DOM, LUN, MAR...) */
+.mini-calendar-weekday {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Casilla de día interactiva */
+.mini-calendar-day {
+  background: #f8f5fd;
+  border: 1px solid transparent;
+  padding: 6px 0;
+  color: #5b2e8a;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font: inherit;
+}
+
+.mini-calendar-day:hover:not(:disabled) {
+  background: #ede5fc;
+}
+
+/* Oculta y deshabilita celdas vacías de relleno */
+.mini-calendar-day:disabled {
+  background: transparent;
+  color: transparent;
+  cursor: default;
+  border: none;
+}
+
+/* Estilo para el día actualmente seleccionado */
+.mini-calendar-day.selected {
+  background: #5b2e8a;
+  color: #fff;
+  border-color: #3d1365;
+}

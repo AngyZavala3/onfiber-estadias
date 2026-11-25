@@ -1,0 +1,52 @@
+
+/* Celda base para cada día en la cuadrícula del calendario mensual */
+.calendar-day-cell {
+  min-height: 100px;
+  background-color: #ffffff;
+  border: solid #e6e1ef;
+  border-width: 0 1px 1px 0;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: background-color 0.15s ease;
+
+  &:hover { background-color: #fcfbfe; }
+  &.out-of-month { background-color: #faf9fc; opacity: 0.45; }
+  &.is-today {
+    background-color: #f3effa;
+    /* Badge circular que encierra el número del día de hoy */
+    & .day-number {
+      background-color: #3d1365;
+      color: #ffffff;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}
+/* Cabecera interna de la celda */
+.day-cell-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2px;
+}
+
+.day-number {
+  font-size: 12px;
+  font-weight: 700;
+  color: #533d8b;
+}
+
+/* Contenedor con scroll vertical para la lista de tickets dentro del día */
+.badges-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  overflow-y: auto;
+  max-height: 80px;
+}

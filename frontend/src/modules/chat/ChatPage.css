@@ -1,0 +1,66 @@
+/* Layout general del módulo de Chat */
+.chat-module-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr) 340px;
+  gap: var(--spacing-xl, 20px);
+  height: calc(100vh - 132px);
+  min-height: 560px;
+  padding: var(--spacing-xl, 20px);
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.chat-module-layout > * {
+  min-width: 0;
+  min-height: 0;
+  min-height: 0;
+}
+
+/* REGLAS RESPONSIVAS (MÓVILES Y TABLETS) */
+
+/* Laptops pequeñas y Tablets horizontales*/
+@media (max-width: 1200px) {
+  .chat-module-layout {
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+    height: auto;
+  }
+
+  .chat-module-layout > *:nth-child(3) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Tablets en vertical */
+@media (max-width: 900px) {
+  .chat-module-layout {
+    grid-template-columns: 1fr; 
+    gap: 16px;
+    height: auto;
+    padding: 12px;
+  }
+
+  .chat-module-layout > *:nth-child(1) {
+    max-height: 300px;
+  }
+
+  .chat-module-layout > *:nth-child(2) {
+    height: 500px;
+  }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+  .chat-module-layout {
+    padding: 8px;
+    gap: 12px;
+  }
+
+  .chat-module-layout > *:nth-child(2) {
+    height: 450px;
+  }
+}

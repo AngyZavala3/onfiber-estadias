@@ -1,0 +1,26 @@
+.chart-header {
+  background-color: #1f0b38;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 12px 16px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.details-toggle-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.details-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

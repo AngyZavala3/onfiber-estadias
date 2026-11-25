@@ -1,0 +1,47 @@
+
+/* Tarjeta contenedora de la sección de próximas citas */
+.upcoming-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+.upcoming-card h4 {
+  margin: 0 0 8px 0;
+  color: #3d1365;
+}
+/* Listado desordenado que agrupa los ítems */
+.upcoming-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.upcoming-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+/* Badge para la fecha y hora de la cita */
+.upcoming-item .time {
+  background: #f1e9fb;
+  color: #3d1365;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+  min-width: 56px;
+  text-align: center;
+}
+.upcoming-item .info .title {
+  font-weight: 700;
+  font-size: 13px;
+}
+.upcoming-item .info .meta {
+  font-size: 12px;
+  color: #666;
+}
+.upcoming-card .empty {
+  color: #777;
+}

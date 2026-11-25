@@ -1,0 +1,51 @@
+
+/* Contenedor para el bloque de técnicos */
+.tech-card { 
+  background: #fff; 
+  border-radius: 8px; 
+  padding: 12px; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+} 
+
+.tech-card h4 { 
+  margin: 0 0 8px 0; 
+  color: #3d1365;
+}
+
+/* Lista vertical que agrupa a los técnicos */
+.tech-list { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 8px;
+}
+
+/* Fila individual que contiene el punto de color y el nombre */
+.tech-item { 
+  display: flex; 
+  gap: 8px; 
+  align-items: center;
+}
+
+.tech-item .dot { 
+  width: 12px; 
+  height: 12px; 
+  border-radius: 50%; 
+  display: inline-block;
+  background-color: var(--dot-color, #ccc); /* Valor por defecto si falla la variable */
+}
+
+/* Colores cíclicos para los puntos usando los nth-child */
+.tech-item:nth-child(6n + 1) .dot { --dot-color: #3d1365; }
+.tech-item:nth-child(6n + 2) .dot { --dot-color: #e67e22; }
+.tech-item:nth-child(6n + 3) .dot { --dot-color: #2e7d32; }
+.tech-item:nth-child(6n + 4) .dot { --dot-color: #1976d2; }
+.tech-item:nth-child(6n + 5) .dot { --dot-color: #8e24aa; }
+.tech-item:nth-child(6n + 6) .dot { --dot-color: #f4511e; }
+
+.tech-name { 
+  font-weight: 600;
+}
+
+.empty { 
+  color: #777;
+}

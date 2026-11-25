@@ -1,0 +1,53 @@
+/* src/modules/calendar/components/CalendarLeftSidebar/CalendarLeftSidebar.css */
+
+/* Tarjeta de Filtro de Técnicos */
+.technician-filter-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.technician-filter-card h4 {
+  margin: 0;
+  color: #3d1365;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.technician-filter-card .field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.technician-filter-card label {
+  margin: 0;
+  color: #3d1365;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* Select con estilo idéntico al de soporte */
+.technician-filter-card .input-field.select-field {
+  width: fit-content;      
+  max-width: 100%;
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #f0eaf8;
+  background-color: #fbf7ff;
+  color: #3d1365;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.technician-filter-card .input-field.select-field:hover,
+.technician-filter-card .input-field.select-field:focus {
+  border-color: #3d1365;
+  background-color: #ffffff;
+}

@@ -1,0 +1,38 @@
+/* Contenedor wrapper flexible para alinear las burbujas de mensaje */
+.message-bubble-wrapper {
+  display: flex;
+  width: 100%;
+}
+
+.support-side { justify-content: flex-end; }
+.customer-side { justify-content: flex-start; }
+
+.message-bubble {
+  max-width: 65%;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.support-side .message-bubble {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-bottom-right-radius: 2px;
+}
+
+/* Alineación a la izquierda para mensajes enviados por el Cliente */
+.customer-side .message-bubble {
+  background-color: var(--color-bg-light);
+  color: var(--color-text-dark);
+  border-bottom-left-radius: 2px;
+}
+
+/* Bloque inferior de metadatos (hora de envío e indicador de canal) */
+.message-meta {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-xs);
+  margin-top: var(--spacing-xs);
+  opacity: 0.8;
+}

@@ -1,0 +1,59 @@
+/* src/modules/clients/components/ClientFile/components/ClientFileDetails.css */
+
+.client-details-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.info-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.section-title {
+  color: #5b2e8a;
+  font: bold 12px/1 sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+  margin: 0 0 10px 0;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  padding: 4px 0;
+  border-bottom: 1px dashed #edf2f7;
+}
+
+.info-row:last-child { border-bottom: none; }
+.info-row span { color: #64748b; }
+.info-row strong { color: #0f172a; font-weight: 600; text-align: right; }
+
+.ip-badge {
+  background: #f0ecf7;
+  color: #5b2e8a;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-weight: 600;
+}
+
+.status-tag {
+  font: bold 10px/1 sans-serif;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 10px;
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.status-tag.active { background: #dcfce7; color: #15803d; }
+.status-tag.inactive, .status-tag.suspended { background: #fee2e2; color: #b91c1c; }

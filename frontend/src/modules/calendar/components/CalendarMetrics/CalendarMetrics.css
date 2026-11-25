@@ -1,0 +1,77 @@
+/* src/modules/calendar/components/CalendarMetrics/CalendarMetrics.css */
+
+.kpi-metrics-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.kpi-metrics-row .kpi-card {
+  padding: 20px;
+  border-radius: var(--radius-md, 12px);
+  box-shadow: var(--shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.06));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kpi-metrics-row .kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Morado (Total Órdenes) */
+.kpi-metrics-row .kpi-card.kpi-total { 
+  background-color: #381d60;
+  color: #ffffff;
+}
+
+/* Mostaza (Pendientes) */
+.kpi-metrics-row .kpi-card.kpi-pending { 
+  background-color: #8c5d1e;
+  color: #ffffff;
+}
+
+/* Verde (Completadas) */
+.kpi-metrics-row .kpi-card.kpi-completed { 
+  background-color: #246b44;
+  color: #ffffff;
+}
+
+/* Rojo(Canceladas) */
+.kpi-metrics-row .kpi-card.kpi-cancelled { 
+  background-color: #8b3232;
+  color: #ffffff;
+}
+
+/* Estilos de texto heredados */
+.kpi-metrics-row .kpi-card span,
+.kpi-metrics-row .kpi-card h2 {
+  color: inherit;
+}
+
+/* Adaptabilidad Móvil */
+@media (max-width: 900px) {
+  .kpi-metrics-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .kpi-metrics-row .kpi-card {
+    padding: 14px 16px;
+  }
+
+  .kpi-metrics-row .kpi-card h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .kpi-metrics-row {
+    grid-template-columns: 1fr;
+  }
+}

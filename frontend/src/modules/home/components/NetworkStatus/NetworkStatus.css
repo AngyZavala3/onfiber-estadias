@@ -1,0 +1,71 @@
+.chart-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.chart-header {
+  background-color: #1f0b38;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 12px 16px;
+  font-size: 14px;
+}
+
+.chart-body {
+  padding: 20px;
+  text-align: center;
+  color: '#ef4444' 
+}
+
+.stability-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.gauge-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #16a34a;
+  display: block;
+}
+
+.gauge-subtitle {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.gauge-subtitle.status-ok {
+  color: #16a34a;
+}
+
+.gauge-subtitle.status-warning {
+  color: #dc2626;
+}
+
+.stability-metrics {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: #475569;
+}
+
+.stability-metrics div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stability-metrics strong {
+  color: #0f172a;
+}

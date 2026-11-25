@@ -1,0 +1,74 @@
+.chart-wrapper {
+  width: 100%;
+}
+
+.chart-body {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.line-chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Estilos Eje X fuera de SVG */
+.chart-months-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 35px; /* Alinea con el margen izquierdo del SVG */
+  padding-right: 35px; /* Alinea con el margen derecho del SVG */
+  margin-top: 6px;
+}
+
+.month-label-item {
+  font-size: 10px;
+  color: #555555;
+  font-family: sans-serif;
+  text-align: center;
+  flex: 1;
+}
+
+.chart-axis {
+  stroke: #cccccc;
+  stroke-width: 1.5;
+}
+
+.chart-grid-line {
+  stroke: #eeeeee;
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.chart-line {
+  fill: none;
+  stroke: #6a1b9a;
+  stroke-width: 2.5;
+}
+
+.chart-point {
+  fill: #1f0b38;
+  stroke: #ffffff;
+  stroke-width: 2;
+  cursor: pointer;
+}
+
+.chart-label-y {
+  font-size: 10px;
+  fill: #666666;
+  text-anchor: end;
+}
+
+.tooltip-bg {
+  fill: #1f0b38;
+}
+
+.tooltip-text {
+  font-size: 9px;
+  fill: #ffffff;
+  font-weight: bold;
+  text-anchor: middle;
+}

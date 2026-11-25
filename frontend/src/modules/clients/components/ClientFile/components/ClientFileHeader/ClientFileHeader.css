@@ -1,0 +1,85 @@
+/* src/modules/clients/components/ClientFile/components/ClientFileHeader.css */
+
+.modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.btn-print {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #5b2e8a;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font: bold 12px/1 sans-serif;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-print:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.btn-close {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #64748b;
+  font: bold 14px/1 sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-close:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+}
+
+.document-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.brand-title {
+  color: #1e1b4b;
+  font: bold 20px/1.2 sans-serif;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+.document-subtitle {
+  color: #64748b;
+  font-size: 13px;
+  margin: 3px 0 0 0;
+}
+
+.document-meta {
+  display: flex;
+  gap: 8px;
+}
+
+.meta-badge {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.header-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 14px 0 18px 0;
+}

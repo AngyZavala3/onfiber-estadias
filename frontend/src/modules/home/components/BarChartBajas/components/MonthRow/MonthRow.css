@@ -1,0 +1,60 @@
+
+.barchart-bajas-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333333;
+}
+
+.cell-month {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #444444;
+}
+
+.cell-value {
+  color: #333333;
+  font-weight: 600;
+  text-align: center;
+}
+
+.row-clickable > td:nth-child(3) {
+  text-align: right;
+}
+
+.percentage-badge {
+  background-color: #f3e8ff;
+  color: #7e22ce;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* Interacción y animación de despliegue */
+.row-clickable {
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.row-clickable:hover {
+  background-color: #fcf8ff;
+}
+
+.row-expanded {
+  background-color: #f5effb;
+}
+
+.arrow-icon {
+  display: inline-block;
+  font-size: 0.65rem;
+  color: #a0a0a0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.arrow-icon.arrow-down {
+  transform: rotate(90deg);
+  color: #7e22ce;
+}

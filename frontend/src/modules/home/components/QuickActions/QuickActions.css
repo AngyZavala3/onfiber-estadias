@@ -1,0 +1,46 @@
+.quick-actions-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #f0ecf7;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.quick-actions-container h3 {
+  color: #3d1365;
+  margin: 0 0 16px 0;
+  font-size: 16px;
+}
+
+.quick-actions-grid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-quick-action {
+  background-color: #5b2e8a;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-quick-action:hover {
+  background-color: #4a2472;
+}
+
+.btn-quick-action.secondary {
+  background-color: #f3eef8;
+  color: #5b2e8a;
+  border: 1px solid #dcd0e8;
+}
+
+.btn-quick-action.secondary:hover {
+  background-color: #5b2e8a;
+  color: #ffffff;
+}

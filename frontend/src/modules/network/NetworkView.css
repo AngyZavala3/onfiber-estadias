@@ -1,0 +1,28 @@
+.contenedor {
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.badge-cliente {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+  padding: 6px 14px;
+  border-radius: 15px;
+  display: inline-block;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.panel-superior {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.panel-izquierdo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}

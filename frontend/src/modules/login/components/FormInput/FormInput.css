@@ -1,0 +1,63 @@
+/* Contenedor del Campo */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Etiqueta del Input */
+.input-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-primary, #3d1365);
+}
+
+/*Contenedor Relativo para Íconos e Input*/
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  color: #888;
+  display: flex;
+}
+/*Estilos de la Caja de Entrada de Texto*/
+.input-wrapper input {
+  width: 100%;
+  padding: 10px 40px 10px 38px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: #fafafa;
+  transition: all 0.2s;
+}
+
+/* Estado Focus: Resaltado visual al seleccionar el campo */
+.input-wrapper input:focus {
+  border-color: var(--color-primary, #3d1365);
+  background-color: #ffffff;
+}
+
+/* Acción Derecha */
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #777;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+/* Feedback al pasar el cursor sobre el botón derecho */
+.toggle-password:hover {
+  color: var(--color-primary, #3d1365);
+}

@@ -1,0 +1,45 @@
+/* components/ChatInput.css */
+
+/* Contenedor principal de la barra de entrada del chat */
+.chat-input-bar {
+  padding: 12px 20px;
+  background-color: var(--color-bg-card, #ffffff);
+  border-top: var(--border-thin, 1px) solid var(--color-bg-light, #e0e0e0);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Campo de texto de entrada para redactar el mensaje */
+.chat-input-bar .input-field {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color, #dcdcdc);
+  border-radius: var(--radius-md, 8px);
+  background-color: var(--color-bg-light, #fafafa);
+  font-size: 0.9rem;
+  color: var(--color-text-dark, #333333);
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.chat-input-bar .input-field:focus {
+  border-color: var(--color-primary, #3d1365);
+  background-color: #ffffff;
+}
+
+.chat-input-bar .btn-primary {
+  background-color: var(--color-primary, #3d1365);
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: var(--radius-md, 8px);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.chat-input-bar .btn-primary:hover {
+  background-color: var(--color-primary-dark, #2a0c47);
+}

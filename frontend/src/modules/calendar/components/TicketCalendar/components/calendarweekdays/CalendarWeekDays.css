@@ -1,0 +1,18 @@
+.calendar-weekdays-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background-color: #f7f5fa;
+  border-left: 1px solid #e6e1ef;
+  border-right: 1px solid #e6e1ef;
+  border-bottom: 1px solid #e6e1ef;
+  text-align: center;
+}
+
+.weekday-cell {
+  padding: 10px 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: #4a1776;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
