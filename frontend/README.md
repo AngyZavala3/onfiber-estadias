@@ -28,6 +28,10 @@ VITE_API_URL=http://localhost:3001
 
 Reinicia Vite después de cambiar el archivo `.env` para que tome la nueva dirección.
 
+### Despliegue en Vercel
+
+Al importar el repositorio, selecciona `frontend` como **Root Directory** y configura `VITE_API_URL` con la URL pública del backend, sin `/api` al final. Esta variable se usa tanto para las peticiones HTTP como para la conexión Socket.IO.
+
 ## Iniciar en modo desarrollo
 
 Primero inicia el backend en otra terminal. Después, desde `frontend`, ejecuta:
