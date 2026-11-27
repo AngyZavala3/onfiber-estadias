@@ -13,9 +13,9 @@ Los documentos y archivos de trabajo que están en la carpeta principal no se ag
 
 Sube este proyecto como un repositorio privado. El archivo `.gitignore` de la raíz limita el repositorio a `backend/`, `frontend/`, este README y `render.yaml`; también se excluyen `.env`, dependencias, compilaciones y la base de datos local.
 
-### 2. PostgreSQL de producción
+### 2. PostgreSQL
 
-Antes de arrancar el backend, crea una base PostgreSQL administrada y guarda su URL de conexión. No uses `backend/dev.db` ni subas credenciales al repositorio. Revisa los precios y límites del proveedor antes de crear recursos.
+Para una prueba sin costo mensual, puedes usar Neon Free, que no requiere tarjeta y ofrece PostgreSQL. Revisa sus límites y respalda tus datos. La base gratuita temporal de Render no se usa en esta configuración y expira a los 30 días. No uses `backend/dev.db` ni subas credenciales al repositorio.
 
 ### 3. Backend en Render
 

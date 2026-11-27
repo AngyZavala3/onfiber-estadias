@@ -75,6 +75,8 @@ El servicio se configura con el Blueprint `render.yaml` ubicado en la raíz del 
 
 Configura en Render las variables `DATABASE_URL`, `JWT_SECRET`, `ENCRYPTION_SECRET` y `CORS_ORIGIN`. `CORS_ORIGIN` debe contener la URL pública del frontend, sin `/` al final; para desarrollo local, usa `http://localhost:5173`. `PORT` lo proporciona Render automáticamente. `TELEGRAM_BOT_TOKEN` es opcional.
 
+Para una prueba gratuita, el Blueprint solicita explícitamente el plan Free. El servicio puede suspenderse tras 15 minutos sin tráfico; Render Postgres Free vence a los 30 días, por lo que la guía de la raíz recomienda Neon Free para evitar esa expiración.
+
 ### Importante sobre seed
 
 El archivo `prisma/seed.ts` actual elimina los registros de la base de datos. No ejecutes `npx prisma db seed` en una base con información que quieras conservar.
